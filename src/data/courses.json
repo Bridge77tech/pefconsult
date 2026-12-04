@@ -16,8 +16,16 @@
         "pageTitle": "Enterprise Risk Management",
         "subtitle": "Our Enterprise Risk Management consultancy course helps businesses identify, assess and manage risks so they bring your teams and company forward, profitably.",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
         ]
       },
       "overview": {
@@ -29,7 +37,7 @@
       },
       "expectedOutcomes": {
         "sectionLabel": "EXPECTED OUTCOMES",
-        "description": "By the end of this course, participants will have the knowledge and practical, mentally needed to understand, implement and utilize a robust Enterprise Risk Management (ERM) framework within their organizations. The attendees will have developed the following competencies:",
+        "description": "By the end of this course, participants will have the knowledge and practical insight needed to understand, implement and use a robust Enterprise Risk Management (ERM) framework within their organizations. Attendees will develop the following competencies:",
         "items": [
           {
             "icon": "speaker",
@@ -55,19 +63,19 @@
       },
       "whoShouldAttend": {
         "sectionLabel": "WHO SHOULD ATTEND?",
-        "description": "By the end of this course, participants will gain the knowledge and practical insights needed to understand, implement, and sustain a robust Enterprise Risk Management (ERM) framework within their organizations. The attendees will have developed the following competencies:",
+        "description": "Designed for the managers who set the organization's risk strategy and the assurance professionals who help put an enterprise-wide framework in place.",
         "items": [
           {
             "role": "Senior & Middle Level Management",
-            "description": "Leaders responsible for overall risk strategy."
+            "description": "Leaders responsible for overall risk strategy"
           },
           {
-            "role": "Internal Control, Internal Audit",
-            "description": "Internal teams managing day to day activities"
+            "role": "Internal Control & Internal Audit",
+            "description": "Teams embedding and reviewing ERM controls"
           },
           {
-            "role": "Senior Management",
-            "description": "Executives needing to integrate risk into operations"
+            "role": "Risk & Compliance Professionals",
+            "description": "Specialists running the ERM process day to day"
           }
         ]
       },
@@ -93,8 +101,18 @@
         "heading": "Ready to Transform?",
         "description": "Bring your team in front of the Risk Management masters and equip them with top-class expertise",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "type": "primary", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "type": "outline", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
         ]
       },
       "downloadModal": {
@@ -134,10 +152,18 @@
       "type": "enterprise-operational-risk",
       "hero": {
         "pageTitle": "Operational Risk Management Framework",
-        "subtitle": "Our Enterprise Risk Management course helps businesses identify, assess, and manage key risks, building resilient systems that safeguard value and ensure stability.",
+        "subtitle": "Our Operational Risk Management course helps organizations find and fix operational risks early, so they run smoothly, perform better and protect their value.",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
         ]
       },
       "overview": {
@@ -149,45 +175,45 @@
       },
       "expectedOutcomes": {
         "sectionLabel": "EXPECTED OUTCOMES",
-        "description": "This course will help their organizations achieve operational excellence, optimize performance, and sustain long-term success.",
+        "description": "By the end of this course, participants will be able to proactively identify and address operational risks, helping their organizations achieve operational excellence and sustain long-term success.",
         "items": [
           {
             "icon": "speaker",
-            "title": "ERM Roles Responsibility",
-            "description": "Comprehensive understanding of the roles and responsibilities of stakeholders involved in implementing and sustaining an ERM framework."
+            "title": "Proactive Risk Identification",
+            "description": "Identify operational risks in processes, people, systems and external events before they cause losses."
           },
           {
             "icon": "lock",
-            "title": "Risk Capacity, Appetite and Tolerance",
-            "description": "Wholesome clarity and deep understanding on risk capacity, risk appetite, and risk tolerance, and how they guide organizational decision-making."
+            "title": "Better Decision-Making",
+            "description": "Use operational risk information to make better, faster decisions across the business."
           },
           {
             "icon": "map",
-            "title": "Roadmap For Implementation",
-            "description": "Acquire a practical roadmap for effective ERM implementation within the organization"
+            "title": "Operational Resilience",
+            "description": "Enhance the organization's resilience so it can absorb disruptions and keep operating."
           },
           {
             "icon": "key",
-            "title": "Appreciate The Risk Management Process",
-            "description": "Gain a comprehensive understanding of the enterprise risk management (ERM) process and its key components."
+            "title": "Value Protection",
+            "description": "Control and mitigate operational risks to protect value and optimize performance."
           }
         ]
       },
       "whoShouldAttend": {
         "sectionLabel": "WHO SHOULD ATTEND?",
-        "description": "By the end of this course, participants will gain the knowledge and practical insights needed to understand, implement, and sustain a robust Enterprise Risk Management (ERM) framework within their organizations. The attendees will have developed the following competencies:",
+        "description": "For the managers who run day-to-day operations and the assurance teams who check that operational risks are being controlled.",
         "items": [
           {
             "role": "Senior & Middle Level Management",
-            "description": "Leaders responsible for overall risk strategy"
+            "description": "Managers accountable for operational performance"
           },
           {
-            "role": "Internal Control, Internal Audit",
-            "description": "Internal teams managing day to day activities"
+            "role": "Internal Control & Internal Audit",
+            "description": "Teams testing controls over daily operations"
           },
           {
-            "role": "Senior Management",
-            "description": "Executives needing to integrate risk into operations"
+            "role": "Risk & Compliance Professionals",
+            "description": "Specialists tracking operational loss events"
           }
         ]
       },
@@ -196,30 +222,40 @@
         "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
         "items": [
           {
-            "quote": "The Enterprise Risk Management was a game-changer for my department. The course materials were practical and immediately applicable",
-            "name": "Mark Oteng Adjei",
-            "role": "CTO, This Financial Institution",
+            "quote": "We now identify operational risks during process design instead of after an incident.",
+            "name": "Bernard Tetteh",
+            "role": "Operations Manager, This Financial Institution",
             "location": "Accra, Ghana"
           },
           {
-            "quote": "We have thoroughly benefitted from the training PEF consult provided. We have developed robust systems and are please with the outcome",
-            "name": "Angela Ubanu",
-            "role": "Financial Manager, This Financial Institution",
+            "quote": "The resilience sessions helped our team rethink how we prepare for disruptions.",
+            "name": "Agnes Mutesi",
+            "role": "Head of Operational Risk, This Financial Institution",
             "location": "Kampala, Uganda"
           }
         ]
       },
       "readyToTransform": {
         "heading": "Ready to Transform?",
-        "description": "Book your place in our Enterprise Risk Management session and equip your team with world-class expertise",
+        "description": "Book your place in our Operational Risk Management Framework session and equip your team with world-class expertise",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "type": "primary", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "type": "outline", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
         ]
       },
       "downloadModal": {
         "heading": "Coming Soon!",
-        "body": "We are currently putting the finishing touches on the Operational Risk Management Framework course module.",
+        "body": "We are currently putting the finishing touches on the Operational Risk Management Framework course manual.",
         "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
         "ctaLabel": "Stay Tuned"
       },
@@ -256,8 +292,16 @@
         "pageTitle": "Credit Risk Management",
         "subtitle": "Our Credit Risk Management course helps businesses evaluate, monitor, and control credit exposure, building stronger systems that protect cash flow and support sustainable growth.",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
         ]
       },
       "overview": {
@@ -269,35 +313,45 @@
       },
       "expectedOutcomes": {
         "sectionLabel": "EXPECTED OUTCOMES",
-        "description": "By the end of this course, participants will gain the knowledge and practical insights needed to understand, implement, and sustain a robust Enterprise Risk Management (ERM) framework within their organizations. The attendees will have developed the following competencies:",
+        "description": "By the end of this course, participants will be able to evaluate, model and manage credit risk, helping their organizations lend more wisely, protect financial stability and improve profitability.",
         "items": [
           {
-            "icon": "person",
-            "title": "Stronger Risk Management",
-            "description": "Gain the ability to manage credit exposure, improve lending decisions, and protect financial stability"
+            "icon": "speaker",
+            "title": "Credit Risk Evaluation",
+            "description": "Evaluate the creditworthiness of customers, counterparties and other entities."
           },
           {
-            "icon": "speaker",
-            "title": "Greater Strategic Impact",
-            "description": "Develop the skills to safeguard your organization's finances and drive sustainable profitability"
+            "icon": "lock",
+            "title": "Credit Risk Modelling",
+            "description": "Use credit risk models to measure and monitor exposure across the lending portfolio."
+          },
+          {
+            "icon": "map",
+            "title": "Optimized Lending",
+            "description": "Manage credit risk to optimize lending activities and protect financial stability."
+          },
+          {
+            "icon": "key",
+            "title": "Profitability & Protection",
+            "description": "Play a key role in securing the organization's interests and finances while enhancing profitability."
           }
         ]
       },
       "whoShouldAttend": {
         "sectionLabel": "WHO SHOULD ATTEND?",
-        "description": "By the end of this course, participants will gain the knowledge and practical insights needed to understand, implement, and sustain a robust Enterprise Risk Management (ERM) framework within their organizations. The attendees will have developed the following competencies:",
+        "description": "Built for the people who approve, manage and recover credit, as well as anyone who wants a deeper understanding of credit risk.",
         "items": [
           {
             "role": "Managers & Team Leads",
-            "description": "Leaders responsible for overseeing credit risk"
+            "description": "Leaders overseeing functions related to credit risk"
           },
           {
             "role": "Credit & Recovery Professionals",
-            "description": "Personnel handling analysis, recovery and repayment"
+            "description": "Teams recovering principal and interest"
           },
           {
-            "role": "Professionals and Learners",
-            "description": "Deepen your knowledge of credit risk evaluation"
+            "role": "Professionals & Learners",
+            "description": "Anyone deepening their knowledge of credit risk"
           }
         ]
       },
@@ -306,30 +360,40 @@
         "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
         "items": [
           {
-            "quote": "The sessions were practical and easy to follow. I've already improved our recovery approach using what I learned.",
-            "name": "Mark Oteng Adjei",
-            "role": "CTO, This Financial Institution",
+            "quote": "The sessions were practical and easy to follow. I've already applied the evaluation techniques to our loan reviews.",
+            "name": "Kwesi Appiah",
+            "role": "Credit Manager, This Financial Institution",
             "location": "Accra, Ghana"
           },
           {
-            "quote": "A valuable experience for anyone working with credit. It strengthened both my technical skills and decision-making.",
+            "quote": "A valuable experience for anyone working with credit. It strengthened how our recovery team prioritizes accounts.",
             "name": "Ama Atebia",
-            "role": "Head of Recruitment, OOAO",
+            "role": "Recovery Officer, This Financial Institution",
             "location": "Kumasi, Ghana"
           }
         ]
       },
       "readyToTransform": {
         "heading": "Ready to Transform?",
-        "description": "Book your place in our Enterprise Risk Management session and equip your team with world-class expertise",
+        "description": "Book your place in our Credit Risk Management session and equip your team with world-class expertise",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "type": "primary", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "type": "outline", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
         ]
       },
       "downloadModal": {
         "heading": "Coming Soon!",
-        "body": "We are currently putting the finishing touches on the Credit Risk Management course module.",
+        "body": "We are currently putting the finishing touches on the Credit Risk Management course manual.",
         "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
         "ctaLabel": "Stay Tuned"
       },
@@ -366,8 +430,16 @@
         "pageTitle": "Fraud Risk Management",
         "subtitle": "Our Fraud Risk Management course helps organizations detect, prevent, and respond to fraudulent activities to protect revenue, assets, and reputation.",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
         ]
       },
       "overview": {
@@ -405,19 +477,19 @@
       },
       "whoShouldAttend": {
         "sectionLabel": "WHO SHOULD ATTEND?",
-        "description": "By the end of this course, participants will gain the knowledge and practical insights needed to understand, implement, and sustain a robust Enterprise Risk Management (ERM) framework within their organizations. The attendees will have developed the following competencies:",
+        "description": "Intended for the professionals who design, test and oversee controls and are expected to detect fraud early and respond to it.",
         "items": [
           {
             "role": "Internal Control Professionals",
-            "description": "Designers and enforcers of internal control"
+            "description": "Design and enforce anti-fraud controls"
           },
           {
             "role": "Internal Audit Professionals",
-            "description": "Independent evaluators of controls and processes"
+            "description": "Evaluate fraud controls and investigate red flags"
           },
           {
             "role": "Risk & Compliance Professionals",
-            "description": "Teams that identify and manage risk and ensure adherence"
+            "description": "Identify fraud risks and ensure policies are followed"
           }
         ]
       },
@@ -426,30 +498,40 @@
         "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
         "items": [
           {
-            "quote": "Strong balance of theory and real-world case examples. This course provides essential training for anyone in governance and control functions.",
-            "name": "Mark Oteng Adjei",
-            "role": "CTO, This Financial Institution",
+            "quote": "Strong balance of theory and real-world case examples. Our fraud risk assessment is now far more thorough.",
+            "name": "Yaw Ofori",
+            "role": "Head of Internal Control, This Financial Institution",
             "location": "Accra, Ghana"
           },
           {
-            "quote": "This very practical course improved my confidence in detecting and preventing fraud risks.",
-            "name": "Angela Ubanu",
-            "role": "Financial Manager, This Financial Institution",
-            "location": "Kampala, Uganda"
+            "quote": "This very practical course improved my confidence in detecting fraud early.",
+            "name": "Chiamaka Eze",
+            "role": "Internal Auditor, This Financial Institution",
+            "location": "Enugu, Nigeria"
           }
         ]
       },
       "readyToTransform": {
         "heading": "Ready to Transform?",
-        "description": "Book your place in our Enterprise Risk Management session and equip your team with world-class expertise",
+        "description": "Book your place in our Fraud Risk Management session and equip your team with world-class expertise",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "type": "primary", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "type": "outline", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
         ]
       },
       "downloadModal": {
         "heading": "Coming Soon!",
-        "body": "We are currently putting the finishing touches on the Fraud Risk Management course module.",
+        "body": "We are currently putting the finishing touches on the Fraud Risk Management course manual.",
         "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
         "ctaLabel": "Stay Tuned"
       },
@@ -486,8 +568,16 @@
         "pageTitle": "Business Continuity Management",
         "subtitle": "Our Business Continuity Management course equips organizations with the tools to identify threats, maintain critical operations, and recover swiftly from disruptions.",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
         ]
       },
       "overview": {
@@ -499,45 +589,45 @@
       },
       "expectedOutcomes": {
         "sectionLabel": "EXPECTED OUTCOMES",
-        "description": "By the end of this course, participants will gain the knowledge and practical tools to design, implement, and maintain an effective Business Continuity Management framework. The attendees will have developed the following competencies:",
+        "description": "By the end of this course, participants will be able to assess business continuity and disaster recovery arrangements and prepare review reports that strengthen the organization's resilience.",
         "items": [
           {
             "icon": "speaker",
-            "title": "Recovery & Resilience Building",
-            "description": "Develop expertise in restoring operations efficiently and strengthening long-term organizational resilience."
+            "title": "Threat & Impact Identification",
+            "description": "Identify potential threats to the organization and their impact on business operations."
           },
           {
             "icon": "person",
-            "title": "Risk & Impact Assessment",
-            "description": "Sharpen your skill in identifying potential disruptions and evaluating their impact on the business."
+            "title": "BCM & DR Assessment",
+            "description": "Apply guidance for assessing business continuity management and disaster recovery arrangements."
           },
           {
             "icon": "map",
-            "title": "Business Continuity Planning",
-            "description": "Grow and sharpen your ability to design and implement effective continuity plans for critical operations."
+            "title": "BCP & DR Review Reports",
+            "description": "Prepare clear business continuity and disaster recovery review reports for management."
           },
           {
             "icon": "key",
-            "title": "Crisis Response & Coordination",
-            "description": "Build the capacity to respond quickly and coordinate actions during disruptions or emergencies."
+            "title": "Organizational Resilience",
+            "description": "Strengthen the organization's ability to respond to and recover from disruption."
           }
         ]
       },
       "whoShouldAttend": {
         "sectionLabel": "WHO SHOULD ATTEND?",
-        "description": "Designed for professionals responsible for ensuring organizational resilience, including risk, operations, IT, and senior management teams involved in disruption planning and recovery.",
+        "description": "Designed for the professionals who assess and assure the organization's ability to keep operating and recover when disruption strikes.",
         "items": [
           {
             "role": "Internal Control Professionals",
-            "description": "Teams ensuring controls and safeguarding assets"
+            "description": "Keep continuity controls in place and tested"
           },
           {
             "role": "Internal Audit Professionals",
-            "description": "Professionals who evaluate controls and governance."
+            "description": "Review BCP and disaster recovery arrangements"
           },
           {
             "role": "Risk & Compliance Professionals",
-            "description": "Teams managing risk and compliance adherence."
+            "description": "Track continuity risks and regulatory requirements"
           }
         ]
       },
@@ -546,13 +636,130 @@
         "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
         "items": [
           {
-            "quote": "This course gave me a clear, practical understanding of how to build and sustain an effective business continuity framework.",
+            "quote": "This course gave me a clear, practical approach to reviewing our disaster recovery plans.",
+            "name": "Emmanuel Darko",
+            "role": "IT Auditor, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "Highly relevant and well-structured. Our BCP review reports are now much clearer for management.",
+            "name": "Neema Mollel",
+            "role": "Risk Manager, This Financial Institution",
+            "location": "Arusha, Tanzania"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Business Continuity Management session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Business Continuity Management course module.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "board-evaluation",
+      "title": "Board Evaluation",
+      "route": "/board-evaluation",
+      "category": "Corporate Governance & Board Effectiveness",
+      "type": "corporate-governance",
+      "hero": {
+        "pageTitle": "Corporate Board Evaluation",
+        "subtitle": "Gain knowledge and practical insights needed to evaluate board performance and effectiveness, strengthen governance practices, and contribute to the long-term success of your organization.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Board Evaluation",
+        "description": "Corporate board evaluation is a process through which a company's board of directors assesses its own performance and effectiveness. This evaluation is typically conducted on a regular basis to ensure that the board is functioning well, making sound decisions, and fulfilling its duties effectively.",
+        "duration": "2 days",
+        "level": "Executive, Senior and Middle Level Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, board members will experience a significant boost in their performance, coupled with strengthened governance practices, ultimately contributing to the long-term success of your organization.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Board Evaluation Principles",
+            "description": "Understand the purpose, principles, and importance of board evaluation in promoting effective corporate governance"
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Governance Gap Identification",
+            "description": "Identify weaknesses in board structures, processes, and practices that may affect effective governance and decision-making."
+          },
+          {
+            "icon": "assessment",
+            "title": "Board Performance Assessment",
+            "description": "Develop the ability to assess board effectiveness, performance, composition, and contribution to organizational objectives."
+          },
+          {
+            "icon": "improvement",
+            "title": "Board Effectiveness Improvement",
+            "description": "Apply evaluation findings to strengthen board accountability, leadership, and overall organizational performance."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "For board members and the leaders who work alongside them, responsible for board composition, appointments, and making sure the board's effectiveness is regularly reviewed.",
+        "items": [
+          {
+            "role": "Board Members",
+            "description": "Individual members of the board"
+          },
+          {
+            "role": "Senior & Middle Level Management",
+            "description": "Execs directly below the board"
+          },
+          {
+            "role": "Human Resource Heads",
+            "description": "Leaders responsible for board appointments"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The training improved my understanding of board effectiveness and the role of structured evaluations in organizational success.",
             "name": "Mark Oteng Adjei",
             "role": "CTO, This Financial Institution",
             "location": "Accra, Ghana"
           },
           {
-            "quote": "Highly relevant and well-structured. This course helped our team improve preparedness and response planning for disruptions.",
+            "quote": "An excellent course for understanding how board evaluations can drive stronger leadership and better decision-making.",
             "name": "Angela Ubanu",
             "role": "Financial Manager, This Financial Institution",
             "location": "Kampala, Uganda"
@@ -561,15 +768,2199 @@
       },
       "readyToTransform": {
         "heading": "Ready to Transform?",
-        "description": "Book your place in our Business Continuity Management session and equip your team with world-class expertise",
+        "description": "Book your place in our Corporate Board Evaluation session and equip your team with world-class expertise",
         "buttons": [
-          { "label": "Book This Course", "icon": "arrow-right", "type": "primary", "action": "bookCourse" },
-          { "label": "Download Course Manual", "icon": "download", "type": "outline", "action": "downloadManual" }
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
         ]
       },
       "downloadModal": {
         "heading": "Coming Soon!",
-        "body": "We are currently putting the finishing touches on the Business Continuity Management course module.",
+        "body": "We are currently putting the finishing touches on the Board Evaluation course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "governance-risk-compliance",
+      "title": "Governance, Risk & Compliance",
+      "route": "/governance-risk-compliance",
+      "category": "Corporate Governance & Board Effectiveness",
+      "type": "corporate-governance",
+      "hero": {
+        "pageTitle": "Governance, Risk & Compliance",
+        "subtitle": "Bring governance, risk management and compliance into one coordinated program, so policies, regulation and enterprise risk stop pulling your organization in different directions.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Governance, Risk & Compliance",
+        "description": "Governance, Risk & Compliance (GRC) is a framework that helps organizations align their business objectives with their risk management and compliance activities. Organizations need to employ GRC strategies to properly handle interdependencies between corporate governance policies, regulatory compliance, and enterprise risk management programs.",
+        "duration": "2 days",
+        "level": "Board, Executive and Senior Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will see how governance, risk and compliance depend on one another and will leave ready to design and roll out a strategic GRC program of their own.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "GRC Framework Fundamentals",
+            "description": "Appreciate the governance, risk management and compliance aspects of the GRC framework and how they connect."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Interdependency Mapping",
+            "description": "Identify the links and gaps between governance policies, regulatory compliance and enterprise risk management programs."
+          },
+          {
+            "icon": "assessment",
+            "title": "Strategic GRC Program Design",
+            "description": "Design a strategic GRC program aligned to the organization's business objectives and risk profile."
+          },
+          {
+            "icon": "improvement",
+            "title": "GRC Implementation",
+            "description": "Implement and sustain the GRC program to improve oversight, accountability and regulatory compliance."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Built for the leaders who own governance, risk and regulatory compliance and need them to work as one framework rather than three separate functions.",
+        "items": [
+          {
+            "role": "Board of Directors",
+            "description": "Oversee the organization's governance, risk and compliance agenda"
+          },
+          {
+            "role": "CEOs",
+            "description": "Align business objectives with risk and compliance"
+          },
+          {
+            "role": "Chief Risk Officers & CFOs",
+            "description": "Integrate enterprise risk and financial control into GRC"
+          },
+          {
+            "role": "Chief Compliance Officers",
+            "description": "Manage regulatory compliance and policy interdependencies"
+          },
+          {
+            "role": "Senior Managers",
+            "description": "Implement GRC processes across business units"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The course showed us how to bring governance, risk and compliance under one framework instead of three separate efforts.",
+            "name": "Kofi Mensah",
+            "role": "Chief Risk Officer, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "A practical program that helped our compliance team align its work with the board's risk agenda.",
+            "name": "Esther Nakato",
+            "role": "Chief Compliance Officer, This Financial Institution",
+            "location": "Kampala, Uganda"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Governance, Risk & Compliance session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Governance, Risk & Compliance course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "corporate-governance-role-of-directors",
+      "title": "Corporate Governance & Role of Directors",
+      "route": "/corporate-governance-role-of-directors",
+      "category": "Corporate Governance & Board Effectiveness",
+      "type": "corporate-governance",
+      "hero": {
+        "pageTitle": "Corporate Governance & Role of Directors",
+        "subtitle": "Understand how your company is directed and controlled, what is expected of its directors, and how good governance balances the interests of every stakeholder.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Corporate Governance & Role of Directors",
+        "description": "Corporate governance is the system of rules, practices, and processes by which a company is directed and controlled. Corporate governance essentially involves balancing the interests of a company's many stakeholders, which can include shareholders, senior management, customers, suppliers, lenders, the government, and the community.",
+        "duration": "2 days",
+        "level": "Board, Executive and Senior Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will understand why corporate governance matters, the risks that come with weak governance, and how to build a governance strategy and assess board performance.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Corporate Governance Principles",
+            "description": "Understand the meaning and purpose of corporate governance and the role directors play within it."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Governance Risk Awareness",
+            "description": "Understand the benefits of good corporate governance and the risks posed by weak governance."
+          },
+          {
+            "icon": "assessment",
+            "title": "Governance Strategy Development",
+            "description": "Learn how to develop a corporate governance strategy that balances the interests of all stakeholders."
+          },
+          {
+            "icon": "improvement",
+            "title": "Reviewing Board Performance",
+            "description": "Learn to assess board performance and strengthen the board's contribution to the organization."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "For directors and the executives who work most closely with the board, all of whom share responsibility for how the company is governed and how stakeholder interests are balanced.",
+        "items": [
+          {
+            "role": "Board Members",
+            "description": "Directors responsible for direction and control of the company"
+          },
+          {
+            "role": "CEOs",
+            "description": "Lead management and report to the board"
+          },
+          {
+            "role": "Chief Risk Officers & CFOs",
+            "description": "Advise the board on risk and financial stewardship"
+          },
+          {
+            "role": "Chief Compliance Officers",
+            "description": "Keep the company within its rules and obligations"
+          },
+          {
+            "role": "Senior Managers",
+            "description": "Put the board's governance decisions into practice"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The course clarified the responsibilities of directors and gave our board a shared language for good governance.",
+            "name": "Yaw Boateng",
+            "role": "Board Member, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "We used what we learned to draft our first formal corporate governance strategy.",
+            "name": "Amina Diallo",
+            "role": "Company Secretary, This Financial Institution",
+            "location": "Dakar, Senegal"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Corporate Governance & Role of Directors session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Corporate Governance & Role of Directors course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "corporate-governance-training-bank-directors",
+      "title": "Corporate Governance Training for Bank Directors",
+      "route": "/corporate-governance-training-bank-directors",
+      "category": "Corporate Governance & Board Effectiveness",
+      "type": "corporate-governance",
+      "hero": {
+        "pageTitle": "Corporate Governance Training for Bank Directors",
+        "subtitle": "Equip your bank's board to lead the risk agenda, from the risk management framework and its limits to the oversight role directors must play.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Corporate Governance for Bank Directors",
+        "description": "This course covers the risk management framework, policies, processes and limits of banks, and how the Board can provide leadership on the risk agenda and drive the Bank toward effective risk management.",
+        "duration": "2 days",
+        "level": "Board of Directors"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, directors will understand the core concepts of corporate governance and their own roles and responsibilities, so they can carry out the board's oversight role with confidence.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Corporate Governance Concepts",
+            "description": "Understand the concepts and principles of corporate governance as they apply to banks."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Bank Risk Framework",
+            "description": "Understand the bank's risk management framework, policies, processes and limits."
+          },
+          {
+            "icon": "assessment",
+            "title": "Board Roles & Responsibilities",
+            "description": "Understand the roles and responsibilities of the board in overseeing the bank effectively."
+          },
+          {
+            "icon": "improvement",
+            "title": "Risk Leadership",
+            "description": "Provide leadership on the risk agenda and drive the bank toward effective risk management."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Created specifically for the directors who sit on bank boards and are accountable for overseeing the bank's risk management framework, policies and limits.",
+        "items": [
+          {
+            "role": "Directors of Bank Boards",
+            "description": "Executive and non-executive directors overseeing the bank's risk agenda"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The training gave our board a much clearer view of the bank's risk limits and how to challenge management on them.",
+            "name": "Kwabena Owusu",
+            "role": "Board Chair, This Bank",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "Practical and focused on what bank directors actually need to oversee risk effectively.",
+            "name": "Wanjiku Mwangi",
+            "role": "Independent Director, This Bank",
+            "location": "Nairobi, Kenya"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Corporate Governance Training for Bank Directors session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Corporate Governance Training for Bank Directors course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "risk-culture-governance-balanced-incentives",
+      "title": "Risk Culture, Risk Governance & Balanced Incentives",
+      "route": "/risk-culture-governance-balanced-incentives",
+      "category": "Corporate Governance & Board Effectiveness",
+      "type": "corporate-governance",
+      "hero": {
+        "pageTitle": "Risk Culture, Risk Governance & Balanced Incentives",
+        "subtitle": "Learn how risk culture, risk governance and the way people are rewarded combine to make risk management work, and how to measure where your bank stands today.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Risk Culture, Governance & Incentives",
+        "description": "This course aims to provide the knowledge on risk culture, risk governance, balanced incentives, and the impact these three components have on effective risk management.",
+        "duration": "3 days",
+        "level": "Senior and Middle Level Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will be able to use maturity rating scales and assessment tools to benchmark their risk policies against best practice and pinpoint gaps in their risk management framework.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Risk Culture Foundations",
+            "description": "Understand risk culture, risk governance and balanced incentives and how each shapes risk management."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Assessment Tools",
+            "description": "Learn the assessment tools and maturity rating scales banks and investors use to benchmark risk policies."
+          },
+          {
+            "icon": "assessment",
+            "title": "Best-Practice Benchmarking",
+            "description": "Benchmark the organization's risk policies and practices against recognized best practices."
+          },
+          {
+            "icon": "improvement",
+            "title": "Framework Gap Identification",
+            "description": "Identify gaps within the existing risk management framework and prioritize improvements."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Aimed at the managers who shape everyday risk behaviour, setting the tone from the top and carrying it through their teams.",
+        "items": [
+          {
+            "role": "Senior Management",
+            "description": "Set the tone at the top for risk-taking and rewards"
+          },
+          {
+            "role": "Middle Managers",
+            "description": "Turn risk culture into everyday team behaviour"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The maturity rating tools helped us see exactly where our risk culture needed work.",
+            "name": "Efua Asamoah",
+            "role": "Head of Risk, This Bank",
+            "location": "Takoradi, Ghana"
+          },
+          {
+            "quote": "We rethought how our incentives reward risk-taking after this course. Very eye-opening.",
+            "name": "Chinedu Okafor",
+            "role": "Senior Manager, This Bank",
+            "location": "Lagos, Nigeria"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Risk Culture, Risk Governance & Balanced Incentives session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Risk Culture, Risk Governance & Balanced Incentives course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "environment-social-governance-framework",
+      "title": "Environmental, Social & Governance Framework",
+      "route": "/environment-social-governance-framework",
+      "category": "Corporate Governance & Board Effectiveness",
+      "type": "corporate-governance",
+      "hero": {
+        "pageTitle": "Environmental, Social & Governance Framework",
+        "subtitle": "Become your organization's ESG champion, bringing practical insight to the environmental, social and governance factors that are already shaping your business.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Environmental, Social & Governance",
+        "description": "The Environmental, Social, and Governance (ESG) framework is a set of criteria that investors and organizations use to evaluate a company's performance in key areas related to sustainability and social responsibility. This course seeks to create ESG champions in organizations who bring practical ESG insight to address the environmental, social and governance factors already impacting business.",
+        "duration": "3 days",
+        "level": "Board, Executive and Senior Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will understand ESG and why it matters, how sustainability creates value, and the leadership it takes to deliver lasting sustainability success.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "ESG & Sustainability",
+            "description": "Appreciate the concept of ESG and how it relates to sustainability."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Importance of ESG",
+            "description": "Know why ESG matters to investors, regulators, customers and the wider community."
+          },
+          {
+            "icon": "assessment",
+            "title": "Value Creation",
+            "description": "Appreciate value creation and the pillars of sustainability."
+          },
+          {
+            "icon": "improvement",
+            "title": "Sustainability Leadership",
+            "description": "Appreciate the role of leadership in achieving sustainability success."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Intended for leaders and assurance professionals who answer to investors and regulators on sustainability, and who will champion ESG inside their organizations.",
+        "items": [
+          {
+            "role": "Directors of Boards",
+            "description": "Set the organization's sustainability direction"
+          },
+          {
+            "role": "CEOs",
+            "description": "Lead ESG strategy and value creation"
+          },
+          {
+            "role": "Chief Risk Officers & CFOs",
+            "description": "Price ESG risk and report on performance"
+          },
+          {
+            "role": "Chief Compliance Officers",
+            "description": "Track ESG disclosure and regulatory requirements"
+          },
+          {
+            "role": "Audit & Risk Professionals",
+            "description": "Assess ESG risks, controls and reporting"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The course turned ESG from a reporting exercise into a real part of our strategy.",
+            "name": "Abena Darko",
+            "role": "Director, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "We came back with a plan to embed ESG into our risk and audit work.",
+            "name": "Tendai Moyo",
+            "role": "Head of Internal Audit, This Financial Institution",
+            "location": "Harare, Zimbabwe"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Environmental, Social & Governance Framework session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Environmental, Social & Governance Framework course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "combined-assurance-framework",
+      "title": "Combined Assurance Framework",
+      "route": "/combined-assurance-framework",
+      "category": "Corporate Governance & Board Effectiveness",
+      "type": "corporate-governance",
+      "hero": {
+        "pageTitle": "Combined Assurance Framework",
+        "subtitle": "Coordinate every assurance provider in your organization to remove duplicated effort, close gaps in coverage and give the board one clear view of risk and control.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Combined Assurance Framework",
+        "description": "A Combined Assurance Framework is a structured approach that organizations use to coordinate and integrate various assurance activities to provide comprehensive assurance over the achievement of objectives and the effectiveness of risk management and control processes. It aims to avoid duplication of efforts, gaps in coverage, and conflicting findings from different assurance providers.",
+        "duration": "3 days",
+        "level": "Senior and Middle Level Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will have practical tools to streamline assurance activities, make assurance processes more effective, and allocate assurance resources where they matter most.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Combined Assurance Principles",
+            "description": "Understand how internal audit, compliance, risk management and other providers work together."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Coverage Gap Identification",
+            "description": "Identify duplication, gaps in coverage and conflicting findings across assurance providers."
+          },
+          {
+            "icon": "assessment",
+            "title": "Streamlined Assurance",
+            "description": "Streamline assurance activities and enhance the overall effectiveness of assurance processes."
+          },
+          {
+            "icon": "improvement",
+            "title": "Resource Optimization",
+            "description": "Optimize resource allocation across assurance functions for a holistic view of governance and control."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Suited to the professionals who provide assurance across the three lines and need to plan their work alongside one another.",
+        "items": [
+          {
+            "role": "Internal Control",
+            "description": "Own and operate controls in day-to-day processes"
+          },
+          {
+            "role": "Internal Audit",
+            "description": "Provide independent assurance to the audit committee"
+          },
+          {
+            "role": "Risk & Compliance Professionals",
+            "description": "Monitor risks and compliance across the business"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "We mapped all our assurance providers for the first time and removed a lot of duplicated work.",
+            "name": "Nana Ama Frimpong",
+            "role": "Head of Internal Audit, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "Our audit committee now receives one coordinated assurance report instead of several.",
+            "name": "Samuel Kiprono",
+            "role": "Head of Compliance, This Financial Institution",
+            "location": "Eldoret, Kenya"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Combined Assurance Framework session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Combined Assurance Framework course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "exploring-strategy",
+      "title": "Exploring Strategy",
+      "route": "/exploring-strategy",
+      "category": "Strategy & Organized Performance",
+      "type": "strategy-performance",
+      "hero": {
+        "pageTitle": "Exploring Strategy",
+        "subtitle": "Read your organization's strategic position clearly, from the forces in its environment to the capabilities, purpose and culture that shape what it can achieve.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Exploring Strategy",
+        "description": "This course examines how to analyze an organization's position in the external environment, both the macro-environment and its industry or sector; analyze the determinants of strategic capability, meaning resources, competences and the linkages between them; understand an organization's purposes, taking into account corporate governance, stakeholder expectations and business ethics; and address the role of history and culture in determining an organization's position.",
+        "duration": "3 days",
+        "level": "Board, Executive and Senior Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will be able to turn environmental and internal analysis into a clear picture of their organization's strategic position, and to see how its purpose and culture shape the choices open to it.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Environmental Analysis",
+            "description": "Draw specific strategic opportunities and threats for the organization from its macro and industry environment."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Strategic Capability (VRIO)",
+            "description": "Analyze how resources and capabilities create sustainable competitive advantage through Value, Rarity, Inimitability and Organization."
+          },
+          {
+            "icon": "assessment",
+            "title": "Organizational Purpose",
+            "description": "Understand how governance, stakeholder expectations and business ethics define what the organization is for."
+          },
+          {
+            "icon": "improvement",
+            "title": "Culture & Strategy",
+            "description": "Use the seven elements of the cultural web to analyze organizational culture and its relationship to strategy."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Aimed at the people who set an organization's direction and need a structured way to assess where it stands before deciding where it should go next.",
+        "items": [
+          {
+            "role": "Board of Directors",
+            "description": "Test management's view of the organization's position"
+          },
+          {
+            "role": "CEOs",
+            "description": "Set strategic direction from a clear market picture"
+          },
+          {
+            "role": "Business Leaders",
+            "description": "Assess the position of their own business units"
+          },
+          {
+            "role": "Chief Risk Officers & CFOs",
+            "description": "Weigh strategic threats against financial capability"
+          },
+          {
+            "role": "Chief Compliance Officers",
+            "description": "Factor governance and ethics into strategic choices"
+          },
+          {
+            "role": "Senior Managers",
+            "description": "Feed environmental and capability analysis into planning"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The VRIO sessions finally gave us a disciplined way to judge which of our capabilities really set us apart.",
+            "name": "Kojo Antwi",
+            "role": "Head of Strategy, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "Using the cultural web on our own organization was eye-opening. We now plan with culture in mind.",
+            "name": "Halima Bello",
+            "role": "Business Leader, This Financial Institution",
+            "location": "Abuja, Nigeria"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Exploring Strategy session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Exploring Strategy course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "competitive-growth-strategies",
+      "title": "Competitive & Growth Strategies",
+      "route": "/competitive-growth-strategies",
+      "category": "Strategy & Organized Performance",
+      "type": "strategy-performance",
+      "hero": {
+        "pageTitle": "Competitive & Growth Strategies",
+        "subtitle": "Choose how your organization competes and where it grows next, from positioning against rivals to picking markets and deciding whether to build, buy or partner.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Competitive & Growth Strategies",
+        "description": "This course covers the strategic choices potentially available to an organization for responding to its positioning issues: how it positions itself against competitors at business level; which products, industries and markets to pursue; and the methods by which to pursue its strategies, whether independently through organic development, through acquisitions, or through strategic alliances with other organizations.",
+        "duration": "3 days",
+        "level": "Board, Executive and Senior Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will be able to evaluate their competitive position, anticipate how rivals will respond, and design business models and growth paths that create and capture value.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Generic Strategies",
+            "description": "Assess business strategy in terms of cost leadership, differentiation, focus and hybrid strategies."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Game Theory in Strategy",
+            "description": "Apply the principles of game theory to anticipate competitor moves and shape business strategy."
+          },
+          {
+            "icon": "assessment",
+            "title": "Business Model Design",
+            "description": "Identify and apply business model components: value creation, value configuration and value capture."
+          },
+          {
+            "icon": "improvement",
+            "title": "Growth Methods",
+            "description": "Choose between organic development, acquisitions and strategic alliances to pursue new products and markets."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Built for leaders who decide where the organization competes and how it grows, and who must back those decisions with sound analysis.",
+        "items": [
+          {
+            "role": "Board of Directors",
+            "description": "Approve growth plans, acquisitions and alliances"
+          },
+          {
+            "role": "CEOs",
+            "description": "Choose the organization's competitive stance"
+          },
+          {
+            "role": "Business Leaders",
+            "description": "Position their units against direct competitors"
+          },
+          {
+            "role": "Chief Risk Officers & CFOs",
+            "description": "Evaluate the risk and return of growth options"
+          },
+          {
+            "role": "Chief Compliance Officers",
+            "description": "Advise on regulatory limits to growth strategies"
+          },
+          {
+            "role": "Senior Managers",
+            "description": "Turn competitive choices into business plans"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The game theory sessions changed how we prepare for competitor reactions before every pricing decision.",
+            "name": "Edem Agbeko",
+            "role": "Business Development Director, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "We used the build, buy or partner framework to rethink our expansion plan for the next three years.",
+            "name": "Fatuma Hassan",
+            "role": "CFO, This Financial Institution",
+            "location": "Dar es Salaam, Tanzania"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Competitive & Growth Strategies session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Competitive & Growth Strategies course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "sustainable-financing",
+      "title": "Sustainable Financing",
+      "route": "/sustainable-financing",
+      "category": "Strategy & Organized Performance",
+      "type": "strategy-performance",
+      "hero": {
+        "pageTitle": "Sustainable Financing",
+        "subtitle": "Bring environmental, social and governance factors into your investment decisions and build the case for long-term, sustainable economic activity.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Sustainable Financing",
+        "description": "Sustainable finance refers to the process of taking environmental, social and governance (ESG) considerations into account when making investment decisions in the financial sector, leading to more long-term investments in sustainable economic activities and projects.",
+        "duration": "2 days",
+        "level": "Board, Executive and Senior Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will understand the principles of sustainable finance and will be able to analyze sustainability data and judge its effect on investment decisions.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Sustainable Finance Principles",
+            "description": "Develop an in-depth understanding of sustainable finance principles and their relevance in today's financial landscape."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "ESG in Investment Decisions",
+            "description": "Take environmental, social and governance considerations into account when making investment decisions."
+          },
+          {
+            "icon": "assessment",
+            "title": "Sustainability Data Analysis",
+            "description": "Analyze and evaluate sustainable finance data and its impact on investment decisions."
+          },
+          {
+            "icon": "improvement",
+            "title": "Long-Term Value Creation",
+            "description": "Direct capital toward sustainable economic activities and projects that deliver long-term returns."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Intended for the leaders and assurance professionals who decide where capital goes and who answer to investors and regulators for sustainability.",
+        "items": [
+          {
+            "role": "Directors of Boards",
+            "description": "Set the institution's sustainable finance policy"
+          },
+          {
+            "role": "CEOs",
+            "description": "Lead the move toward sustainable investment"
+          },
+          {
+            "role": "Chief Risk Officers & CFOs",
+            "description": "Price ESG risk in lending and investment"
+          },
+          {
+            "role": "Chief Compliance Officers",
+            "description": "Track sustainable finance regulation and disclosure"
+          },
+          {
+            "role": "Audit & Risk Professionals",
+            "description": "Review how ESG factors enter financing decisions"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "We now screen every major financing decision for ESG risk, using the approach we learned on this course.",
+            "name": "Akua Owusu-Ansah",
+            "role": "Chief Risk Officer, This Bank",
+            "location": "Kumasi, Ghana"
+          },
+          {
+            "quote": "A clear introduction to sustainable finance that our board could act on straight away.",
+            "name": "Peter Mwale",
+            "role": "Director, This Bank",
+            "location": "Lusaka, Zambia"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Sustainable Financing session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Sustainable Financing course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "strategy-formulation-implementation",
+      "title": "Strategy Formulation & Implementation",
+      "route": "/strategy-formulation-implementation",
+      "category": "Strategy & Organized Performance",
+      "type": "strategy-performance",
+      "hero": {
+        "pageTitle": "Strategy Formulation & Implementation",
+        "subtitle": "Move from strategic intent to results: shape a strategy that fits your organization, put it into practice, and lead change when conditions shift.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Strategy Formulation & Implementation",
+        "description": "Strategy formulation and implementation are critical processes that organizations undertake to define their long-term goals and objectives and outline the actions needed to achieve them. The course covers how a strategy actually takes shape in an organization and what strategists actually do, explains the relationship between strategy and how people work together within different structures and systems, and covers leadership of strategic change.",
+        "duration": "3 days",
+        "level": "Board, Executive and Senior Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will have a comprehensive understanding of the issues and techniques of strategy, and will know how to identify unique strategies, put them in place and adapt when conditions change.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Strategy Issues & Techniques",
+            "description": "Gain a comprehensive understanding of the issues and techniques strategists use in practice."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Unique Strategy Identification",
+            "description": "Identify distinctive strategies suited to the organization's goals and long-term objectives."
+          },
+          {
+            "icon": "assessment",
+            "title": "Structures & Systems",
+            "description": "Align people, organizational structures and systems so the chosen strategy can be delivered."
+          },
+          {
+            "icon": "improvement",
+            "title": "Leading Strategic Change",
+            "description": "Lead strategic change and adapt the strategy when conditions change."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "For the leaders who own the strategy end to end, from setting long-term goals to making sure the organization actually delivers them.",
+        "items": [
+          {
+            "role": "Board of Directors",
+            "description": "Approve strategy and monitor its delivery"
+          },
+          {
+            "role": "CEOs",
+            "description": "Lead strategy formulation and organizational change"
+          },
+          {
+            "role": "Business Leaders",
+            "description": "Translate strategy into business unit plans"
+          },
+          {
+            "role": "Chief Risk Officers & CFOs",
+            "description": "Resource the strategy and manage its risks"
+          },
+          {
+            "role": "Chief Compliance Officers",
+            "description": "Keep implementation within regulatory bounds"
+          },
+          {
+            "role": "Senior Managers",
+            "description": "Drive day-to-day execution across teams"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "For the first time our strategy document came with a realistic plan for structures, systems and people to deliver it.",
+            "name": "Selorm Tetteh",
+            "role": "Strategy Manager, This Financial Institution",
+            "location": "Ho, Ghana"
+          },
+          {
+            "quote": "The sessions on leading strategic change helped us steer the organization through a difficult restructuring.",
+            "name": "Grace Achieng",
+            "role": "CEO, This Financial Institution",
+            "location": "Kisumu, Kenya"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Strategy Formulation & Implementation session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Strategy Formulation & Implementation course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "framework-monitoring-evaluation",
+      "title": "Framework for Monitoring & Evaluation",
+      "route": "/framework-monitoring-evaluation",
+      "category": "Strategy & Organized Performance",
+      "type": "strategy-performance",
+      "hero": {
+        "pageTitle": "Framework for Monitoring & Evaluation",
+        "subtitle": "Track what your programmes really achieve, setting up a results-based monitoring and evaluation system that measures outcomes and impact, not just activity.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Framework for Monitoring & Evaluation",
+        "description": "This course focuses on Results-Based Monitoring and Evaluation (M&E). Results-based M&E differs from traditional implementation-focused M&E in that it moves beyond an emphasis on inputs and outputs to a greater focus on outcomes and impacts, with techniques for linking and tracking indicators to assess the progress of a project or programme toward long-term results.",
+        "duration": "3 days",
+        "level": "Senior and Middle Level Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will have the skills to manage programmes and projects from planning through evaluation, and the knowledge to set up and run a results-based M&E system.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Results-Based M&E",
+            "description": "Understand how results-based M&E shifts the focus from inputs and outputs to outcomes and impact."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Indicator Design & Tracking",
+            "description": "Link and track indicators that show progress toward a project or programme's long-term results."
+          },
+          {
+            "icon": "assessment",
+            "title": "Programme Management Skills",
+            "description": "Supervise, manage, plan, implement, monitor and evaluate programmes and projects."
+          },
+          {
+            "icon": "improvement",
+            "title": "M&E System Setup",
+            "description": "Set up and implement a results-based monitoring and evaluation system in the organization."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Designed for the people who plan, run and report on programmes and projects and need evidence of the results they deliver.",
+        "items": [
+          {
+            "role": "Performance M&E Officers",
+            "description": "Design indicators and run monitoring and evaluation day to day"
+          },
+          {
+            "role": "Managers",
+            "description": "Plan and implement programmes and projects"
+          },
+          {
+            "role": "Senior Managers",
+            "description": "Use M&E results to steer programmes and report impact"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "Our reports now show outcomes and impact instead of just activities, and our funders have noticed.",
+            "name": "Ama Serwaa",
+            "role": "M&E Officer, This Development Organization",
+            "location": "Tamale, Ghana"
+          },
+          {
+            "quote": "The indicator design sessions were practical and immediately useful for our programme reviews.",
+            "name": "Joseph Nkurunziza",
+            "role": "Programme Manager, This Development Organization",
+            "location": "Kigali, Rwanda"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Framework for Monitoring & Evaluation session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Framework for Monitoring & Evaluation course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "risk-management-frameworks-information-systems",
+      "title": "Risk Management Framework for Information Systems",
+      "route": "/risk-management-frameworks-information-systems",
+      "category": "Information Systems, IT Governance and Audit",
+      "type": "it-governance-audit",
+      "hero": {
+        "pageTitle": "Risk Management Framework for Information Systems",
+        "subtitle": "Apply the Risk Management Framework (RMF) to manage security and privacy risk across your information systems, from categorization through continuous monitoring.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "RMF for Information Systems",
+        "description": "This course provides guidelines for applying the Risk Management Framework (RMF) to information systems and organizations. The RMF provides a disciplined, structured and flexible process for managing security and privacy risk that includes information security categorization; control selection, implementation and assessment; system and common control authorizations; and continuous monitoring. It also includes activities to prepare organizations to execute the framework at appropriate risk management levels.",
+        "duration": "3 days",
+        "level": "Professional and Middle Level Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will be able to take an information system through each step of the RMF and help their organization manage security and privacy risk in a disciplined, repeatable way.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Security Categorization",
+            "description": "Categorize information and systems by the impact a loss of confidentiality, integrity or availability would have."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Control Selection & Implementation",
+            "description": "Select, implement and assess security and privacy controls suited to each system's risk."
+          },
+          {
+            "icon": "assessment",
+            "title": "System Authorization",
+            "description": "Prepare the evidence and decisions needed for system and common control authorizations."
+          },
+          {
+            "icon": "improvement",
+            "title": "Continuous Monitoring",
+            "description": "Set up ongoing monitoring so control effectiveness and system risk are tracked over time."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "For the assurance and technology professionals who secure information systems and need a structured framework for managing their security and privacy risk.",
+        "items": [
+          {
+            "role": "Internal Control",
+            "description": "Design and operate controls over information systems"
+          },
+          {
+            "role": "Internal Audit",
+            "description": "Assess whether RMF controls work as intended"
+          },
+          {
+            "role": "Risk & Compliance Professionals",
+            "description": "Manage security and privacy risk and its regulation"
+          },
+          {
+            "role": "IT Professionals",
+            "description": "Implement and monitor controls on the systems they run"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The RMF sessions gave our IT and risk teams one common process for authorizing new systems.",
+            "name": "Kweku Ansah",
+            "role": "IT Risk Manager, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "We set up continuous monitoring for our core systems straight after the course.",
+            "name": "Lindiwe Dube",
+            "role": "Information Security Officer, This Financial Institution",
+            "location": "Johannesburg, South Africa"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Risk Management Framework for Information Systems session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Risk Management Framework for Information Systems course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "information-systems-risk-management",
+      "title": "Information Systems Risk Management",
+      "route": "/information-systems-risk-management",
+      "category": "Information Systems, IT Governance and Audit",
+      "type": "it-governance-audit",
+      "hero": {
+        "pageTitle": "Information Systems Risk Management",
+        "subtitle": "Protect the information assets your organization depends on, keeping data confidential, accurate and available, and maintaining the trust of your stakeholders.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Information Systems Risk Management",
+        "description": "Information systems are critical assets that store, process and transmit sensitive data, making them vulnerable to various threats and vulnerabilities. Effective Information Systems Risk Management helps organizations protect their information assets, ensure data confidentiality, integrity and availability, and maintain the trust of stakeholders.",
+        "duration": "3 days",
+        "level": "Professional and Middle Level Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will be able to identify and manage the risks facing their information systems and keep the organization compliant with information security and data privacy requirements.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Threat & Vulnerability Assessment",
+            "description": "Identify the threats and vulnerabilities facing systems that store, process and transmit sensitive data."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Confidentiality, Integrity & Availability",
+            "description": "Apply controls that keep information confidential, accurate and available when it is needed."
+          },
+          {
+            "icon": "assessment",
+            "title": "Regulatory Compliance",
+            "description": "Ensure compliance with regulatory requirements for information security and data privacy."
+          },
+          {
+            "icon": "improvement",
+            "title": "Stakeholder Trust",
+            "description": "Protect information assets in ways that maintain the confidence of customers, regulators and partners."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Suited to the teams who safeguard the organization's data and systems, from those who operate the technology to those who review and regulate it.",
+        "items": [
+          {
+            "role": "Internal Control",
+            "description": "Maintain controls protecting sensitive data"
+          },
+          {
+            "role": "Internal Audit",
+            "description": "Review information security and privacy controls"
+          },
+          {
+            "role": "Risk & Compliance Professionals",
+            "description": "Track data privacy and security obligations"
+          },
+          {
+            "role": "IT Professionals",
+            "description": "Run and secure the organization's information systems"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "We finally have a clear register of our information system risks and who owns each one.",
+            "name": "Adwoa Boakye",
+            "role": "Head of IT Risk, This Bank",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "The data privacy compliance sessions were exactly what our team needed ahead of our regulator's review.",
+            "name": "Musa Ibrahim",
+            "role": "Compliance Manager, This Bank",
+            "location": "Kano, Nigeria"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Information Systems Risk Management session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Information Systems Risk Management course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "information-technology-governance",
+      "title": "Information Technology Governance",
+      "route": "/information-technology-governance",
+      "category": "Information Systems, IT Governance and Audit",
+      "type": "it-governance-audit",
+      "hero": {
+        "pageTitle": "Information Technology Governance",
+        "subtitle": "Give your board and executives an integrated way to direct IT, so that technology investment, resources and performance stay aligned with the business.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Information Technology Governance",
+        "description": "Effectively managing and governing an organization's Information Technology (IT) demands and resources is a major concern of the Board and executive management in modern enterprises. It is therefore important that corporate management adopt an integrated and comprehensive approach to the governance of IT and its resources. IT Governance helps the organization to effectively align, invest, measure, deploy and sustain the strategic and tactical direction and value proposition of IT in support of the business.",
+        "duration": "2 days",
+        "level": "Executive and Senior Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will appreciate why IT governance matters and will be able to plan, deploy and sustain IT governance policies, processes and tools that help the business use IT better.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "IT Governance Issues",
+            "description": "Appreciate the issues, challenges and growing importance of IT governance for the board and executives."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Governance Policy & Process",
+            "description": "Plan and develop an effective IT governance policy, process, techniques and tools."
+          },
+          {
+            "icon": "assessment",
+            "title": "Deployment & Sustainability",
+            "description": "Deploy IT governance across the organization and sustain it as technology and the business change."
+          },
+          {
+            "icon": "improvement",
+            "title": "Better Use of IT",
+            "description": "Design processes that align IT investment, resources and performance with business goals."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Aimed at the executives who decide how much the organization invests in IT and are answerable for the value and risk that investment brings.",
+        "items": [
+          {
+            "role": "CEOs",
+            "description": "Set direction for IT in support of the business"
+          },
+          {
+            "role": "Chief Risk Officers & CFOs",
+            "description": "Oversee IT investment, value and risk"
+          },
+          {
+            "role": "Chief Compliance Officers",
+            "description": "Ensure IT meets regulatory obligations"
+          },
+          {
+            "role": "Senior Managers",
+            "description": "Put IT governance processes into practice"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "Our executive team now reviews IT investments against business goals using a single governance framework.",
+            "name": "Nii Armah Quaye",
+            "role": "CFO, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "A clear, practical guide to what executives should expect from IT governance.",
+            "name": "Rose Atieno",
+            "role": "CEO, This Financial Institution",
+            "location": "Mombasa, Kenya"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Information Technology Governance session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Information Technology Governance course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "information-technology-general-controls",
+      "title": "Information Technology General Controls",
+      "route": "/information-technology-general-controls",
+      "category": "Information Systems, IT Governance and Audit",
+      "type": "it-governance-audit",
+      "hero": {
+        "pageTitle": "Information Technology General Controls",
+        "subtitle": "Build the foundation of a strong IT control environment with general controls that keep your systems and data secure, reliable and trustworthy.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Information Technology General Controls",
+        "description": "Information Technology General Controls (ITGC) are a set of controls designed to ensure the integrity, confidentiality and availability of an organization's information technology systems and data. ITGC are fundamental controls that apply to all information systems and help provide a foundation for effective IT governance and the overall control environment. These controls are essential for maintaining the security and reliability of IT systems and the data they process.",
+        "duration": "2 days",
+        "level": "Professional and Middle Level Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will understand the role of general controls in the IT control environment and will be able to design, review and strengthen ITGC across their systems.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "ITGC Fundamentals",
+            "description": "Understand how general controls protect the integrity, confidentiality and availability of systems and data."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Control Domains",
+            "description": "Review access, change management, IT operations and backup controls that apply to all information systems."
+          },
+          {
+            "icon": "assessment",
+            "title": "Testing General Controls",
+            "description": "Plan and perform tests that show whether general controls are designed and operating effectively."
+          },
+          {
+            "icon": "improvement",
+            "title": "Stronger Control Environment",
+            "description": "Use ITGC as a foundation for effective IT governance and the wider control environment."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "For the professionals who build, run and test the controls that every information system relies on.",
+        "items": [
+          {
+            "role": "Internal Control",
+            "description": "Own general controls across IT systems"
+          },
+          {
+            "role": "Internal Audit",
+            "description": "Test general controls as part of audits"
+          },
+          {
+            "role": "Risk & Compliance Professionals",
+            "description": "Rely on ITGC for regulatory assurance"
+          },
+          {
+            "role": "IT Professionals",
+            "description": "Operate access, change and backup controls"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The control testing sessions changed how we plan our ITGC reviews each year.",
+            "name": "Eunice Asare",
+            "role": "IT Audit Manager, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "Our IT team understands why each general control matters, not just how to perform it.",
+            "name": "Jean-Paul Habimana",
+            "role": "IT Manager, This Financial Institution",
+            "location": "Kigali, Rwanda"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Information Technology General Controls session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Information Technology General Controls course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "auditing-information-technology-projects",
+      "title": "Auditing Information Technology Projects",
+      "route": "/auditing-information-technology-projects",
+      "category": "Information Systems, IT Governance and Audit",
+      "type": "it-governance-audit",
+      "hero": {
+        "pageTitle": "Auditing Information Technology Projects",
+        "subtitle": "Help your IT projects succeed by bringing internal audit in early to assess project risks, whether systems are built in-house or with third-party providers.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Auditing Information Technology Projects",
+        "description": "Whether IT projects are developed in-house or co-sourced with third-party providers, they are fraught with challenges that must be considered carefully to ensure success. Internal auditing can contribute to the success of IT projects by assessing project-related risks. By helping project teams respond to risks, internal auditing can increase the project's chance of success.",
+        "duration": "3 days",
+        "level": "Professional and Middle Level Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will be able to assess the risks in IT projects and take an active role in project reviews without compromising internal audit's independence.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Project Risk Framework",
+            "description": "Use a framework for assessing risks across the life of an IT project."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Audit Independence",
+            "description": "Learn how internal audit can actively participate in project reviews while maintaining independence."
+          },
+          {
+            "icon": "assessment",
+            "title": "In-House & Co-Sourced Projects",
+            "description": "Recognize the specific challenges of projects built in-house or with third-party providers."
+          },
+          {
+            "icon": "improvement",
+            "title": "Improving Project Success",
+            "description": "Help project teams respond to identified risks and increase the project's chance of success."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Designed for the professionals who review, govern or deliver IT projects and want those projects to succeed.",
+        "items": [
+          {
+            "role": "Internal Control",
+            "description": "Build controls into new systems from the start"
+          },
+          {
+            "role": "Internal Audit",
+            "description": "Review IT projects while staying independent"
+          },
+          {
+            "role": "Risk & Compliance Professionals",
+            "description": "Assess the risk profile of major IT projects"
+          },
+          {
+            "role": "IT Professionals",
+            "description": "Deliver projects that meet control requirements"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "We now join major IT projects at the planning stage instead of auditing them after go-live.",
+            "name": "Kofi Adomako",
+            "role": "Chief Internal Auditor, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "The framework helped our project teams see audit as a partner rather than an obstacle.",
+            "name": "Thandiwe Phiri",
+            "role": "IT Project Manager, This Financial Institution",
+            "location": "Blantyre, Malawi"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Auditing Information Technology Projects session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Auditing Information Technology Projects course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "auditing-information-technology",
+      "title": "Auditing Information Technology",
+      "route": "/auditing-information-technology",
+      "category": "Information Systems, IT Governance and Audit",
+      "type": "it-governance-audit",
+      "hero": {
+        "pageTitle": "Auditing Information Technology",
+        "subtitle": "Examine your organization's IT infrastructure, applications, data and processes against recognized standards, and plan and deliver an IT audit with confidence.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Auditing Information Technology",
+        "description": "An Information Technology audit is the examination and evaluation of an organization's information technology infrastructure, applications, data use and management, policies, procedures and operational processes against recognized standards or established policies.",
+        "duration": "3 days",
+        "level": "Professional and Middle Level Management"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will understand the IT risk management process and will have the knowledge to plan and deliver an IT audit from start to finish.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "IT Risk Management Process",
+            "description": "Understand the process of IT risk management and how it shapes the audit."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "IT Audit Planning",
+            "description": "Plan an IT audit, setting scope, objectives and approach based on risk."
+          },
+          {
+            "icon": "assessment",
+            "title": "Evaluating IT Environments",
+            "description": "Evaluate infrastructure, applications, data management and operational processes against standards."
+          },
+          {
+            "icon": "improvement",
+            "title": "Delivering the Audit",
+            "description": "Carry out fieldwork and report IT audit findings that management can act on."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Built for the assurance professionals who are expected to examine IT as part of their work, whatever their technical background.",
+        "items": [
+          {
+            "role": "Internal Control",
+            "description": "Prepare IT controls for audit review"
+          },
+          {
+            "role": "Internal Audit",
+            "description": "Plan and deliver IT audits"
+          },
+          {
+            "role": "Risk & Compliance Professionals",
+            "description": "Use IT audit results to manage risk"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "I can now plan and lead an IT audit on my own, which I could not do before this course.",
+            "name": "Yaa Asantewaa Boadu",
+            "role": "Internal Auditor, This Financial Institution",
+            "location": "Cape Coast, Ghana"
+          },
+          {
+            "quote": "A practical course that demystified IT audit for our whole assurance team.",
+            "name": "Ibrahim Sesay",
+            "role": "Head of Internal Audit, This Financial Institution",
+            "location": "Freetown, Sierra Leone"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Auditing Information Technology session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Auditing Information Technology course manual.",
+        "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
+        "ctaLabel": "Stay Tuned"
+      },
+      "otherPrograms": []
+    },
+    {
+      "id": "internal-audit-process",
+      "title": "Internal Audit Process",
+      "route": "/internal-audit-process",
+      "category": "Information Systems, IT Governance and Audit",
+      "type": "it-governance-audit",
+      "hero": {
+        "pageTitle": "Internal Audit Process",
+        "subtitle": "Learn a systematic, disciplined approach to internal audit assignments that improves your organization's governance, risk management and control processes.",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "overview": {
+        "badge": "Course Overview",
+        "heading": "Internal Audit Process",
+        "description": "The internal audit process is a systematic and independent examination of an organization's activities to assess and improve the effectiveness of its governance, risk management and control processes.",
+        "duration": "3 days",
+        "level": "Professional Level"
+      },
+      "expectedOutcomes": {
+        "sectionLabel": "EXPECTED OUTCOMES",
+        "description": "By the end of this course, participants will be able to carry out internal audit assignments using a systematic and disciplined approach, from planning through reporting and follow-up.",
+        "items": [
+          {
+            "icon": "principles",
+            "title": "Systematic Audit Approach",
+            "description": "Learn a systematic and disciplined approach to performing internal audit assignments."
+          },
+          {
+            "icon": "gap-analysis",
+            "title": "Governance, Risk & Control",
+            "description": "Assess how effective the organization's governance, risk management and control processes are."
+          },
+          {
+            "icon": "assessment",
+            "title": "Planning & Fieldwork",
+            "description": "Plan engagements, gather evidence and evaluate it objectively and independently."
+          },
+          {
+            "icon": "improvement",
+            "title": "Reporting & Follow-Up",
+            "description": "Communicate findings clearly and follow up to confirm that improvements are made."
+          }
+        ]
+      },
+      "whoShouldAttend": {
+        "sectionLabel": "WHO SHOULD ATTEND?",
+        "description": "Created for internal auditors in every type of institution who want a structured, disciplined way to deliver their assignments.",
+        "items": [
+          {
+            "role": "Internal Auditors",
+            "description": "Auditors in all institutions, from new joiners to audit leads"
+          }
+        ]
+      },
+      "testimonials": {
+        "sectionLabel": "TESTIMONIALS",
+        "description": "Our training and implementations have transformed thousands of businesses across the continent. This is what a few of them have to say about us:",
+        "items": [
+          {
+            "quote": "The structured approach has made our audit assignments far more consistent across the team.",
+            "name": "Akosua Mensah",
+            "role": "Senior Internal Auditor, This Financial Institution",
+            "location": "Accra, Ghana"
+          },
+          {
+            "quote": "Clear guidance on every stage of the audit process. Ideal for auditors at any level.",
+            "name": "David Ochieng",
+            "role": "Internal Auditor, This Financial Institution",
+            "location": "Nakuru, Kenya"
+          }
+        ]
+      },
+      "readyToTransform": {
+        "heading": "Ready to Transform?",
+        "description": "Book your place in our Internal Audit Process session and equip your team with world-class expertise",
+        "buttons": [
+          {
+            "label": "Book This Course",
+            "icon": "arrow-right",
+            "type": "primary",
+            "action": "bookCourse"
+          },
+          {
+            "label": "Download Course Manual",
+            "icon": "download",
+            "type": "outline",
+            "action": "downloadManual"
+          }
+        ]
+      },
+      "downloadModal": {
+        "heading": "Coming Soon!",
+        "body": "We are currently putting the finishing touches on the Internal Audit Process course manual.",
         "secondaryText": "Check back soon or contact us on our email info@pefconsult.com to be notified when it's ready.",
         "ctaLabel": "Stay Tuned"
       },

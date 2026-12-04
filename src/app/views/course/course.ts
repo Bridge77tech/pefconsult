@@ -32,6 +32,11 @@ export class Course implements OnInit {
     person: 'assets/course/person.png',
   };
 
+  /** Risk courses use the named icons above; newer programmes use their theme's icon folder. */
+  outcomeIcon(name: string): string {
+    return this.outcomeIcons[name] ?? `${this.theme?.iconDir}/${name}.svg`;
+  }
+
   // Figma course hero photo strip (order as in the design)
   readonly carouselImages = [1, 2, 3, 4, 5, 6].map((n) => ({
     src: `images/course/course-photo-${n}.jpg`,

@@ -6,6 +6,12 @@
   [style.--course-circle-light]="theme.circleLight"
   [style.--course-circle-dark]="theme.circleDark"
   [style.--course-card-bg]="theme.cardBg"
+  [style.--course-attend-card-bg]="theme.attendCardBg"
+  [style.--course-accent]="theme.accent"
+  [style.--course-accent-hover]="theme.accentHover"
+  [style.--course-accent-soft]="theme.accentSoft"
+  [style.--course-testimonial-bg]="theme.testimonialBg"
+  [style.--course-transform-bg]="theme.transformBg"
 >
   <div class="course-body">
 
@@ -36,10 +42,10 @@
 
       <div class="cta-section">
         <button class="btn-outline" (click)="bookCourse()">
-          Book This Course <img src="assets/course/arrow-right.svg" alt="" />
+          Book This Course <span class="btn-icon icon-arrow" aria-hidden="true"></span>
         </button>
         <button class="btn-outline" (click)="downloadManual()">
-          Download Course Manual <img src="assets/course/download.svg" alt="" />
+          Download Course Manual <span class="btn-icon icon-download" aria-hidden="true"></span>
         </button>
       </div>
     </div>
@@ -84,7 +90,7 @@
       <div class="outcomes-grid">
         @for (outcome of course.expectedOutcomes.items; track $index) {
           <div class="info-card">
-            <img class="card-icon" [src]="outcomeIcons[outcome.icon] ?? outcomeIcons['speaker']" alt="" />
+            <img class="card-icon" [src]="outcomeIcon(outcome.icon)" alt="" />
             <div class="card-text">
               <span class="card-title">{{ outcome.title }}</span>
               <span class="card-desc">{{ outcome.description }}</span>
@@ -100,8 +106,8 @@
       <p class="section-desc">{{ course.whoShouldAttend.description }}</p>
       <div class="attend-grid">
         @for (attendee of course.whoShouldAttend.items; track $index) {
-          <div class="info-card">
-            <span class="card-icon person-icon"><img src="assets/course/person.png" alt="" /></span>
+          <div class="info-card attend-card">
+            <span class="card-icon person-icon"><img [src]="theme.personIcon" alt="" /></span>
             <div class="card-text">
               <span class="card-title">{{ attendee.role }}</span>
               <span class="card-desc">{{ attendee.description }}</span>
@@ -136,10 +142,10 @@
         <p>{{ course.readyToTransform.description }}</p>
         <div class="transform-btns">
           <button class="btn-primary" (click)="bookCourse()">
-            Book This Course <img src="assets/course/arrow-right-white.svg" alt="" />
+            Book This Course <span class="btn-icon icon-arrow" aria-hidden="true"></span>
           </button>
           <button class="btn-outline" (click)="downloadManual()">
-            Download Course Manual <img src="assets/course/download.svg" alt="" />
+            Download Course Manual <span class="btn-icon icon-download" aria-hidden="true"></span>
           </button>
         </div>
       </div>

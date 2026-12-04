@@ -6,8 +6,8 @@ section {
   box-sizing: border-box;
   border-radius: 12px;
 
-  // Figma: 45% white glass, 12.5px blur, shadow at 0 opacity (none)
-  background-color: theme-get(colors, menuBackgroundColor);
+  // Figma glass was 45% white; raised to 85% so the nav stays readable over photos and banners
+  background-color: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(12.5px);
   -webkit-backdrop-filter: blur(12.5px);
 

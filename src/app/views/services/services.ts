@@ -98,7 +98,7 @@ export class Services {
       label: 'Corporate *Governance* & Training (Bank Directors)',
       titleWidth: 276,
       iconUrl: this._images.coporateGovernance,
-      path: '/coporate-governance-training-bank-directors',
+      path: '/corporate-governance-training-bank-directors',
     },
     {
       label: 'Risk Culture, *Governance* & *Balanced* Incentives',

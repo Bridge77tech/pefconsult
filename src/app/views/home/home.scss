@@ -214,24 +214,35 @@ section {
           @include respond-to(mobile) { margin-top: theme-get(spaces, xs); }
         }
 
-        // Figma "Hero" false → True: 0.8s after load, 1437ms Bouncy. The headline block slides in
-        // from x -660 (fading in), the card rises from y 686, the label shifts 10px right.
+        // Soft entrance (replaces Figma's 1437ms Bouncy slide): each piece drifts a short way
+        // and comes into focus on a long, overshoot-free ease-out, one after another.
         .content-header h3,
         .content-header p,
         .content-header small,
         .reach-out {
-          transition-property: transform, opacity;
-          transition-duration: 1437ms;
-          transition-timing-function: $spring-bouncy;
-          transition-delay: 0.8s;
+          transition-property: transform, opacity, filter;
+          transition-duration: 1800ms;
+          transition-timing-function: $ease-soft;
+          transition-delay: 0.5s;
         }
+
+        .content-header h3 { transition-delay: 0.7s; }
+        .content-header p { transition-delay: 0.95s; }
+        .reach-out { transition-delay: 1.2s; transition-duration: 2000ms; }
       }
 
       &:not(.revealed) .content {
+        .content-header small,
         .content-header h3,
-        .content-header p { transform: translateX(-780px); opacity: 0; }
-        .content-header small { transform: translateX(-10px); }
-        .reach-out { transform: translate(-10px, 150px); }
+        .content-header p { transform: translateY(18px); opacity: 0; filter: blur(6px); }
+        .reach-out { transform: translateY(28px); opacity: 0; filter: blur(6px); }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .content .content-header h3,
+        .content .content-header p,
+        .content .content-header small,
+        .content .reach-out { transition-duration: 600ms; transition-delay: 0s; transform: none; filter: none; }
       }
     }
 

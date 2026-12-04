@@ -150,27 +150,37 @@ section {
       cursor: pointer;
       transition: background-color 0.2s, transform 0.2s;
 
-      img { display: block; width: 24px; height: 24px; }
+      // icon glyphs are masks filled with the button's text colour, so they follow the theme
+      .btn-icon {
+        display: block;
+        flex-shrink: 0;
+        width: 24px;
+        height: 24px;
+        background-color: currentColor;
+        mask: var(--btn-icon) center / contain no-repeat;
+      }
+      .icon-arrow { --btn-icon: url('/assets/course/arrow-right.svg'); }
+      .icon-download { --btn-icon: url('/assets/course/download.svg'); }
 
       @include respond-to(mobile) { font-size: theme-get(fontSizes, xs); }
     }
 
     .btn-outline {
       background-color: theme-get(colors, whiteColor);
-      color: theme-get(colors, primary);
-      border: 1px solid theme-get(colors, primary);
+      color: var(--course-accent);
+      border: 1px solid var(--course-accent);
       padding: 11px 23px; // 12px/24px from the outer edge, inside the stroke
 
-      &:hover { background-color: theme-get(colors, lighterPrimary); }
+      &:hover { background-color: var(--course-accent-soft); }
     }
 
     .btn-primary {
-      background-color: theme-get(colors, primary);
+      background-color: var(--course-accent);
       color: theme-get(colors, whiteColor);
       border: none;
       padding: 12px 32px;
 
-      &:hover { background-color: theme-get(colors, activeHoveColor); transform: translateY(-1px); }
+      &:hover { background-color: var(--course-accent-hover); transform: translateY(-1px); }
     }
 
     // ─── COURSE OVERVIEW BANNER ─────────────────────────────────────────────
@@ -316,7 +326,7 @@ section {
         line-height: 22px;
         font-weight: theme-get(weights, bold);
         text-transform: uppercase;
-        color: theme-get(colors, primary);
+        color: var(--course-accent);
       }
 
       .section-desc {
@@ -337,6 +347,8 @@ section {
       padding: 24px;
       border-radius: 12px;
       background-color: var(--course-card-bg);
+
+      &.attend-card { background-color: var(--course-attend-card-bg); }
 
       .card-icon {
         display: block;
@@ -371,7 +383,7 @@ section {
         line-height: 22px;
         letter-spacing: -0.8px;
         font-weight: theme-get(weights, semiBold);
-        color: theme-get(colors, primary);
+        color: var(--course-accent);
       }
 
       .card-desc {
@@ -392,35 +404,36 @@ section {
       @include respond-to(tablet) { grid-template-columns: 1fr; grid-auto-rows: auto; gap: theme-get(spaces, xs); }
     }
 
+    // Figma row of three cards; courses list one to five audiences, so extra cards wrap below
     .attend-grid {
-      display: flex;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 32px;
 
-      .info-card { flex: 1 1 0; min-width: 0; }
+      .info-card { min-width: 0; }
       .card-title { white-space: nowrap; }
 
       @include respond-to(laptop) { .card-title { white-space: normal; } }
-      @include respond-to(tablet) { flex-direction: column; gap: theme-get(spaces, xs); }
+      @include respond-to(tablet) { grid-template-columns: 1fr; gap: theme-get(spaces, xs); }
     }
 
+    // Figma: two 562px testimonial cards side by side
     .testimonials-grid {
-      display: flex;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 562px));
       justify-content: space-between;
       gap: 24px;
 
-      @include respond-to(tablet) { flex-direction: column; }
+      @include respond-to(tablet) { grid-template-columns: 1fr; }
 
       .testimonial-card {
-        flex: 0 1 562px;
         display: flex;
         flex-direction: column;
         gap: 24px;
         padding: 24px 16px;
         border-radius: 16px;
-        background-color: theme-get(colors, lightPrimary);
+        background-color: var(--course-testimonial-bg);
         color: theme-get(colors, primaryTextColor);
-
-        @include respond-to(tablet) { flex: none; }
       }
 
       .quote {
@@ -440,7 +453,7 @@ section {
       .author-title {
         font-size: 24px;
         line-height: 32px;
-        color: theme-get(colors, primary);
+        color: var(--course-accent);
       }
 
       .author-role,
@@ -450,6 +463,18 @@ section {
       }
     }
 
+    // ─── Course theme covers Course Overview → Testimonials only; the hero and
+    // everything after Testimonials (and the download popup) use the website colours
+    .hero-section,
+    .transform-section,
+    .browse-section,
+    .modal-overlay {
+      --course-accent: #{theme-get(colors, primary)};
+      --course-accent-hover: #{theme-get(colors, activeHoveColor)};
+      --course-accent-soft: #{theme-get(colors, lighterPrimary)};
+      --course-transform-bg: rgba(224, 218, 201, 0.15);
+    }
+
     // ─── READY TO TRANSFORM ─────────────────────────────────────────────────
     .transform-section {
       display: flex;
@@ -457,7 +482,7 @@ section {
       align-items: flex-start;
       gap: 40px;
       padding: 100px $gutter;
-      background-color: rgba(224, 218, 201, 0.15);
+      background-color: var(--course-transform-bg);
       color: theme-get(colors, textColorBrown);
 
       @include respond-to(tablet) { padding: theme-get(spaces, lg) 5%; gap: theme-get(spaces, sm); }
@@ -563,7 +588,7 @@ section {
         &:hover {
           box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
 
-          .prog-title { color: theme-get(colors, primary); }
+          .prog-title { color: var(--course-accent); }
         }
       }
     }
@@ -637,7 +662,7 @@ section {
         line-height: 19px;
         letter-spacing: -0.56px;
 
-        img { width: 12px; height: 12px; }
+        .btn-icon { width: 12px; height: 12px; }
       }
 
       // everything below the hero sits on one #FEFFFA band, sections 40px apart
@@ -809,7 +834,7 @@ section {
           line-height: 19px;
           letter-spacing: -0.56px;
 
-          img { width: 12px; height: 12px; }
+          .btn-icon { width: 12px; height: 12px; }
         }
 
         .btn-outline { padding: 7px 11px; }
@@ -863,7 +888,7 @@ section {
       font-size: 2rem;
       line-height: 1;
       cursor: pointer;
-      color: theme-get(colors, primary);
+      color: var(--course-accent);
       opacity: 0.5;
       transition: opacity 0.2s;
       &:hover { opacity: 1; }
@@ -874,10 +899,10 @@ section {
 
       .modal-icon {
         margin-bottom: theme-get(spaces, md);
-        color: theme-get(colors, primary);
+        color: var(--course-accent);
         display: inline-flex;
         padding: 20px;
-        background: rgba(theme-get(colors, primary), 0.05);
+        background: color-mix(in srgb, var(--course-accent) 5%, transparent);
         border-radius: 50%;
         animation: iconPulse 2s infinite;
         svg { width: 48px; height: 48px; }
@@ -885,7 +910,7 @@ section {
 
       h3 {
         margin-bottom: theme-get(spaces, sm);
-        color: theme-get(colors, primary);
+        color: var(--course-accent);
         font-size: 1.5rem;
         font-weight: 700;
       }
@@ -894,7 +919,7 @@ section {
         margin-bottom: theme-get(spaces, sm);
         color: #4b5563;
         line-height: 1.6;
-        strong { color: theme-get(colors, primary); }
+        strong { color: var(--course-accent); }
         &.secondary-text { font-size: 0.9rem; opacity: 0.8; margin-bottom: theme-get(spaces, md); }
       }
 
@@ -919,9 +944,9 @@ section {
     }
 
     @keyframes iconPulse {
-      0%   { transform: scale(1); box-shadow: 0 0 0 0 rgba(theme-get(colors, primary), 0.2); }
-      70%  { transform: scale(1.05); box-shadow: 0 0 0 15px rgba(theme-get(colors, primary), 0); }
-      100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(theme-get(colors, primary), 0); }
+      0%   { transform: scale(1); box-shadow: 0 0 0 0 color-mix(in srgb, var(--course-accent) 20%, transparent); }
+      70%  { transform: scale(1.05); box-shadow: 0 0 0 15px color-mix(in srgb, var(--course-accent) 0%, transparent); }
+      100% { transform: scale(1); box-shadow: 0 0 0 0 color-mix(in srgb, var(--course-accent) 0%, transparent); }
     }
   }
 }
