@@ -237,13 +237,6 @@ section {
         .content-header p { transform: translateY(18px); opacity: 0; filter: blur(6px); }
         .reach-out { transform: translateY(28px); opacity: 0; filter: blur(6px); }
       }
-
-      @media (prefers-reduced-motion: reduce) {
-        .content .content-header h3,
-        .content .content-header p,
-        .content .content-header small,
-        .content .reach-out { transition-duration: 600ms; transition-delay: 0s; transform: none; filter: none; }
-      }
     }
 
     // ─── MOBILE DESCRIPTION ─────────────────────────────────────────────────

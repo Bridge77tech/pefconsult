@@ -103,9 +103,8 @@
     background: #b3b3b3;
   }
   
-  html {
-    scroll-behavior: smooth;
-  }
+  // No global smooth scrolling: a new page must open at the top instantly, not animate up from
+  // the previous scroll position. In-page jumps (e.g. to the footer) request smooth themselves.
 
   // Figma prototype motion is skipped for visitors who ask for reduced motion
   @media (prefers-reduced-motion: reduce) {

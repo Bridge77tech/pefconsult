@@ -29,7 +29,9 @@
       transition:
         transform 220ms ease,
         opacity 220ms ease;
-      will-change: transform, opacity;
+      // transform only: will-change on opacity makes this a backdrop root, which stops the
+      // nav's backdrop blur from seeing (and blurring) the page behind it
+      will-change: transform;
 
       // Figma mobile nav: 358x38 bar, 12px from the top, 16px from the sides
       @include respond-to(mobile) {

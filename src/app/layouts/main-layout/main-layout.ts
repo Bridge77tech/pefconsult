@@ -47,14 +47,8 @@ ngOnInit() {
     .subscribe(event => {
       this.checkRoute(event.urlAfterRedirects);
       if (typeof window !== 'undefined') {
-        setTimeout(() => {
-          window.scrollTo(0, 0);
-          document.documentElement.scrollTop = 0;
-          document.body.scrollTop = 0;
-          if (document.scrollingElement) {
-            (document.scrollingElement as HTMLElement).scrollTop = 0;
-          }
-        }, 0);
+        // Jump straight to the top of the new page (no visible scroll animation)
+        setTimeout(() => window.scrollTo({ top: 0, left: 0, behavior: 'instant' }), 0);
       }
     });
 }
